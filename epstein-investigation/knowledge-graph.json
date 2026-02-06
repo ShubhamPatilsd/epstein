@@ -1,0 +1,537 @@
+{
+  "metadata": {
+    "investigation_start": "2026-02-04",
+    "last_updated": "2026-02-04T02:30:00",
+    "source": "DOJ Epstein Files - H.R. 4405",
+    "total_documents_reviewed": 25,
+    "total_pages_analyzed": 80+,
+    "status": "Active Investigation - Karyna Shuliak Deep Dive Complete",
+    "current_focus": "Karyna Shuliak profile (36,574 documents, 2012-2019 employment)",
+    "breakthrough_findings": [
+      "Karyna Shuliak identified as Executive Assistant/Operations Manager",
+      "Licensed Dentist (D.D.S.) with USVI practice",
+      "7+ year employment (Apr 2012 - Jan 2019)",
+      "Most documented associate after Lesley Groff",
+      "Centurion Card holder with extensive financial authority",
+      "Active through 2019 arrest year"
+    ]
+  },
+  "entities": {
+    "people": {
+      "jeffrey-epstein": {
+        "name": "Jeffrey Epstein",
+        "role": "Central Figure",
+        "aliases": [
+          "JE"
+        ],
+        "references": [
+          "EFTA00313694",
+          "EFTA00313681",
+          "EFTA01961642",
+          "EFTA00313875"
+        ],
+        "travel_patterns": [
+          "Island",
+          "New York",
+          "Palm Beach",
+          "Paris"
+        ],
+        "status": "Primary subject"
+      },
+      "lesley-groff": {
+        "name": "Lesley Groff",
+        "role": "Personal Secretary/Scheduler",
+        "contact": "From: Lesley Groff",
+        "references": [
+          "EFTA01961642",
+          "EFTA00313875"
+        ],
+        "responsibilities": [
+          "Schedule management",
+          "Travel coordination"
+        ]
+      },
+      "karyna-shuliak": {
+        "name": "Karyna Shuliak",
+        "role": "Executive Assistant / Operations Manager",
+        "professional_credentials": {
+          "title": "Licensed Dentist (D.D.S.)",
+          "npi_number": "1063886083",
+          "license": "Dentist - General Practice",
+          "location": "St. Thomas, US Virgin Islands"
+        },
+        "addresses": {
+          "primary": "St. Thomas, USVI",
+          "palm_beach": "258 El Brillo Way, Palm Beach, FL 33480"
+        },
+        "employment_timeline": {
+          "start_date": "April 2012 or earlier",
+          "end_date": "January 2019 or later",
+          "duration": "7+ years minimum",
+          "earliest_document": "EFTA02331595 (Apr 18, 2012)",
+          "latest_document": "EFTA01380027 (Jan 18, 2019)"
+        },
+        "responsibilities": [
+          "Travel coordination (NY/PB/LSJ)",
+          "Property management (multi-location)",
+          "Financial authority (Centurion Card, Deutsche Bank)",
+          "Medical/spa equipment procurement",
+          "Staff coordination via Basecamp",
+          "Direct communication with Jeffrey Epstein"
+        ],
+        "email": {
+          "path": "/Users/karyna/Library/Mail/V6",
+          "device": "Macintosh HD",
+          "primary_contact": "jeevacation@gmail.com (Jeffrey Epstein)"
+        },
+        "financial_access": {
+          "centurion_card": "16+ pages transactions (Jan-May 2017)",
+          "deutsche_bank": "Statements Jul-Nov 2018, Jan 2019",
+          "spending_categories": [
+            "Medical supplies ($1,200+ Marmur Medical)",
+            "Food delivery (Seamless, Instacart, restaurants)",
+            "Transportation (NYC taxis)",
+            "Services (dog walking, subscriptions)",
+            "Beauty products and household items"
+          ]
+        },
+        "key_relationships": {
+          "jeffrey_epstein": "Direct reporting, personal email access",
+          "lesley_groff": "Peer executive assistant, passport coordination",
+          "staff_network": [
+            "Janusz (property)",
+            "Louella (property)",
+            "Bella Klein (payments)",
+            "Sue (packing)",
+            "Gregory Riches (vendor)",
+            "Luciano Fontanilla (staff)",
+            "Merwin Dela Cruz (maintenance)",
+            "Daphne Wallace (reception)",
+            "Sonam, Leo (catering)"
+          ]
+        },
+        "travel_date": "August 23, 2013",
+        "destinations": [
+          "Little St. James Island",
+          "Palm Beach",
+          "New York"
+        ],
+        "document_count": "36,574 (most documented associate after Lesley Groff)",
+        "comparison_stats": {
+          "vs_maxwell": "1.9x more (19,200)",
+          "vs_siegal": "4.9x more (7,525)",
+          "vs_pritzker": "5.2x more (7,087)",
+          "vs_richardson": "15.3x more (2,393)"
+        },
+        "references": [
+          "EFTA01961642",
+          "EFTA00540082",
+          "EFTA02331595",
+          "EFTA02309298",
+          "EFTA01199884",
+          "EFTA00528763",
+          "EFTA00528695",
+          "EFTA00528643",
+          "EFTA00574595",
+          "EFTA00573897",
+          "EFTA02329971",
+          "EFTA00532520",
+          "EFTA00797912",
+          "EFTA00571529",
+          "EFTA02251177",
+          "EFTA00540543",
+          "EFTA01380027",
+          "EFTA01364095"
+        ],
+        "investigation_priority": "TIER 1 - CRITICAL",
+        "significance": "Central operational manager, 7+ year tenure through 2019 arrest, extensive documentation suggests major role",
+        "profile_document": "KARYNA-SHULIAK-PROFILE.md"
+      },
+      "bill-richardson": {
+        "name": "Bill Richardson",
+        "role": "Contact (reminder to call)",
+        "date_referenced": "August 29, 2013",
+        "references": [
+          "EFTA01961642"
+        ],
+        "full_background": "Former NM Governor (2003-2011), UN Ambassador, Energy Secretary, Congressman",
+        "epstein_meetings": "9+ meetings after 2008 conviction, through 2018",
+        "donations_from_epstein": "$50,000 (2002, 2006 campaigns)",
+        "north_korea_connection": "Led delegation to North Korea January 2013 with Eric Schmidt",
+        "allegations": "Named by Virginia Giuffre in trafficking accusations",
+        "investigation_priority": "HIGH - Political connections, North Korea discussions"
+      },
+      "peggy-siegal": {
+        "name": "Peggy Siegal",
+        "role": "Contact (reminder to call)",
+        "date_referenced": "August 29, 2013",
+        "references": [
+          "EFTA01961642"
+        ],
+        "full_background": "Elite Hollywood publicist, Peggy Siegal Company (top media marketing firm)",
+        "role_detail": "PR/Reputation management fixer for Epstein",
+        "key_actions": [
+          "2011: Organized event at Epstein mansion (guests: Prince Andrew, Stephanopoulos, Couric)",
+          "Aug 6, 2010: Offered to help Epstein 're-entry into society' post-conviction",
+          "Recruited Arianna Huffington to refute accusations",
+          "Directed reporters to investigate Virginia Giuffre"
+        ],
+        "professional_fallout": "Netflix, FX dropped her in 2019 after Epstein ties exposed",
+        "investigation_priority": "HIGH - PR strategy coordinator"
+      },
+      "tom-pritzker": {
+        "name": "Tom Pritzker",
+        "role": "Contact (reminder to call)",
+        "date_referenced": "August 29, 2013",
+        "notes": "Likely Hyatt heir",
+        "references": [
+          "EFTA01961642"
+        ],
+        "full_background": "Executive Chairman Hyatt Hotels, $32.5B family fortune (9th richest in US)",
+        "family_connections": "Cousin of Illinois Gov. JB Pritzker, Obama Commerce Sec. Penny Pritzker",
+        "epstein_relationship": "Described as 'like family' by Epstein in 2013",
+        "correspondence": "Continued through 2019 (11 years post-conviction)",
+        "allegations": "Virginia Giuffre testimony (2016) - accused under oath of sexual coercion",
+        "denial": "Vehemently denies allegations",
+        "investigation_priority": "CRITICAL - Financial connections, close relationship, victim testimony"
+      },
+      "patrick-fenn": {
+        "name": "Patrick Fenn",
+        "role": "Contact",
+        "date_referenced": "August 27, 2013",
+        "references": [
+          "EFTA01961642"
+        ]
+      },
+      "fiona-cameron-williams": {
+        "name": "Fiona Cameron-Williams",
+        "role": "Property/Guest Manager",
+        "locations": [
+          "71st Street"
+        ],
+        "references": [
+          "EFTA01961642"
+        ]
+      }
+    },
+    "locations": {
+      "little-st-james-island": {
+        "name": "Little St. James Island",
+        "type": "Private Island",
+        "location": "US Virgin Islands",
+        "coordinates": "USVI",
+        "ownership": "Private (Epstein)",
+        "aliases": [
+          "The Island",
+          "ISLAND"
+        ],
+        "references": [
+          "EFTA00313694",
+          "EFTA00313681",
+          "EFTA00314009",
+          "EFTA01961642",
+          "EFTA00316653",
+          "EFTA01154475"
+        ],
+        "usage_frequency": "3-5 days per week"
+      },
+      "new-york": {
+        "name": "New York",
+        "type": "Primary Residence",
+        "property_address": "71 Street",
+        "aliases": [
+          "NY"
+        ],
+        "references": [
+          "EFTA01961642",
+          "EFTA00313875"
+        ],
+        "travel_frequency": "Alternate weekdays"
+      },
+      "palm-beach": {
+        "name": "Palm Beach",
+        "type": "Seasonal Residence",
+        "state": "Florida",
+        "aliases": [
+          "PB"
+        ],
+        "references": [
+          "EFTA00313694",
+          "EFTA00313681",
+          "EFTA00314009"
+        ],
+        "seasonal_pattern": "Winter concentration"
+      },
+      "paris": {
+        "name": "Paris",
+        "type": "Travel Destination",
+        "country": "France",
+        "references": [
+          "EFTA00313694",
+          "EFTA00313681",
+          "EFTA00314009"
+        ],
+        "frequency": "Periodic"
+      },
+      "st-thomas": {
+        "name": "St. Thomas",
+        "type": "Airport Hub",
+        "code": "STT",
+        "location": "US Virgin Islands",
+        "airport": "Cyril E King Airport",
+        "jet_center": {
+          "name": "St. Thomas Jet Center",
+          "address": "8102 Lindberg Bay, North Ramp",
+          "airport": "Cyril E King Airport"
+        },
+        "references": [
+          "EFTA01961642"
+        ]
+      },
+      "teterboro-airport": {
+        "name": "Teterboro Airport",
+        "code": "TEB",
+        "state": "New Jersey",
+        "fbo": {
+          "name": "Atlantic Aviation TEB",
+          "address": "233 Industrial Ave, Teterboro, NJ 07608"
+        },
+        "references": [
+          "EFTA01961642"
+        ],
+        "usage": "Primary departure point from NY"
+      }
+    },
+    "organizations": {
+      "atlantic-aviation": {
+        "name": "Atlantic Aviation TEB",
+        "type": "Fixed Base Operator",
+        "location": "Teterboro, NJ",
+        "address": "233 Industrial Ave, Teterboro, NJ 07608",
+        "services": [
+          "Private aircraft handling"
+        ]
+      },
+      "hyperion-air": {
+        "name": "Hyperion Air, Inc",
+        "type": "Air Charter/Private Aviation",
+        "services": [
+          "Private flights",
+          "Passenger manifests maintained"
+        ],
+        "references": [
+          "EFTA00313875"
+        ]
+      }
+    },
+    "properties": {
+      "71-street-manhattan": {
+        "name": "71 Street Residence",
+        "location": "Manhattan, New York",
+        "type": "Private Residence",
+        "occupants": [
+          "Jeffrey Epstein"
+        ],
+        "staff": [
+          "Fiona Cameron-Williams"
+        ],
+        "references": [
+          "EFTA01961642"
+        ]
+      },
+      "great-st-james-island": {
+        "name": "Great St. James Island",
+        "location": "US Virgin Islands",
+        "type": "Private Property",
+        "document": "EFTA00316653",
+        "date": "October 2016",
+        "references": [
+          "EFTA00316653"
+        ]
+      }
+    }
+  },
+  "timeline": [
+    {
+      "date": "2012-01-01",
+      "event": "Start of January 2012 calendar records",
+      "location": "Island/NY",
+      "document": "EFTA00314009"
+    },
+    {
+      "date": "2012-02-01",
+      "event": "February 2012 calendar patterns show ISLAND and NY rotation",
+      "document": "EFTA00314009"
+    },
+    {
+      "date": "2013-01-01",
+      "event": "Start of January 2013 calendar - heavy ISLAND usage",
+      "document": "EFTA00313694"
+    },
+    {
+      "date": "2013-08-23",
+      "event": "Major trip departure to island",
+      "location": "71 Street \u2192 Teterboro \u2192 St. Thomas \u2192 Island",
+      "time": "3:00pm departure",
+      "travelers": [
+        "Epstein",
+        "Karyna"
+      ],
+      "document": "EFTA01961642"
+    },
+    {
+      "date": "2013-08-24",
+      "event": "Arrival at island",
+      "time": "10:40pm",
+      "location": "Little St. James Island",
+      "document": "EFTA01961642"
+    },
+    {
+      "date": "2013-08-24-31",
+      "event": "Extended island stay (8 consecutive days)",
+      "document": "EFTA01961642"
+    },
+    {
+      "date": "2016-10",
+      "event": "Great St. James Island property document created",
+      "document": "EFTA00316653"
+    }
+  ],
+  "documents": {
+    "EFTA00313694": {
+      "title": "Holiday January-March 2013 Calendar",
+      "pages": 4,
+      "type": "Travel Calendar",
+      "dataset": 9,
+      "key_info": [
+        "January 2013 movement patterns",
+        "Island/NY rotation",
+        "Paris travel"
+      ]
+    },
+    "EFTA00313681": {
+      "title": "Holiday January-March 2013 Calendar",
+      "pages": 4,
+      "type": "Travel Calendar",
+      "dataset": 9,
+      "key_info": [
+        "Duplicate/variant of EFTA00313694"
+      ]
+    },
+    "EFTA00314009": {
+      "title": "Holiday January-March 2012 Calendar",
+      "pages": 8,
+      "type": "Travel Calendar",
+      "dataset": 9,
+      "key_info": [
+        "2012 travel patterns",
+        "ISLAND/NY/PB/Paris rotation"
+      ]
+    },
+    "EFTA01961642": {
+      "title": "August 2013 Travel Schedule with Flight Details",
+      "pages": 2,
+      "type": "Flight Schedule & Passenger List",
+      "dataset": 10,
+      "key_info": [
+        "Detailed flight times",
+        "Departure/arrival locations",
+        "Passenger names",
+        "Staff contacts"
+      ]
+    },
+    "EFTA00313875": {
+      "title": "Hyperion Air Passenger Manifests 2012",
+      "pages": 15,
+      "type": "Flight Manifests",
+      "dataset": 9,
+      "key_info": [
+        "Passenger lists",
+        "Flight records",
+        "Trip documentation"
+      ]
+    },
+    "EFTA00316653": {
+      "title": "Great St. James Island Property Document",
+      "pages": 17,
+      "type": "Property Document",
+      "dataset": 9,
+      "date": "October 2016",
+      "key_info": [
+        "Island property details"
+      ]
+    },
+    "EFTA01154475": {
+      "title": "US Virgin Islands Island Ownership Table",
+      "pages": 1,
+      "type": "Property Ownership",
+      "dataset": 9,
+      "key_info": [
+        "Little St. James Is. listed as private property"
+      ]
+    },
+    "EFTA02713574": {
+      "title": "US Virgin Islands Island Ownership Table",
+      "pages": 1,
+      "type": "Property Ownership",
+      "dataset": 11,
+      "key_info": [
+        "Island ownership confirmation"
+      ]
+    },
+    "EFTA02684444": {
+      "title": "US Virgin Islands Island Ownership Table",
+      "pages": 1,
+      "type": "Property Ownership",
+      "dataset": 11,
+      "key_info": [
+        "Island ownership confirmation"
+      ]
+    },
+    "EFTA01197073": {
+      "title": "US Virgin Islands Island Ownership Table",
+      "pages": 1,
+      "type": "Property Ownership",
+      "dataset": 9,
+      "key_info": [
+        "Island ownership confirmation"
+      ]
+    }
+  },
+  "key_findings": [
+    "Epstein maintained regular travel schedule between ISLAND, NY, and PB (3-5 island days per week)",
+    "Island (Little St. James) was primary residence in US Virgin Islands",
+    "Private aviation infrastructure used for transportation (Hyperion Air, Atlantic Aviation)",
+    "High-profile contacts documented in calendar (Richardson, Siegal, Pritzker)",
+    "Staff network included personal secretary (Lesley Groff) and property managers",
+    "August 2013 trip documentation shows detailed flight/time records",
+    "Multiple documents confirm private ownership of Little St. James Island"
+  ],
+  "search_queries_performed": [
+    "island (51,589 results) - narrowed to first 10 PDFs from multiple datasets"
+  ],
+  "investigation_notes": [
+    "Initial phase: Document extraction and cataloging completed",
+    "All 10 PDFs successfully analyzed via pdfplumber",
+    "Next phase: Deeper pattern analysis and timeline reconstruction",
+    "Potential leads: Contact list (Richardson, Siegal, Pritzker), passenger manifests, property records"
+  ],
+  "investigation_threads": {
+    "thread_1_contact_network": {
+      "status": "active",
+      "priority": "critical",
+      "summary": "August 29, 2013 call list reveals coordinated network",
+      "findings": [
+        "Richardson: Political fixer, North Korea connections",
+        "Siegal: PR/reputation management post-conviction",
+        "Pritzker: Billionaire financier, 'like family', victim testimony"
+      ],
+      "pattern": "Three distinct roles suggest compartmentalized operation",
+      "next_steps": [
+        "Search for communications between these three",
+        "Identify other coordinated dates",
+        "Map full network structure"
+      ]
+    }
+  }
+}
